@@ -1,0 +1,12 @@
+This repository contains a modified version of nmapAutomator.
+
+Original project:
+- Name: nmapAutomator
+- Author: 21y4d
+- Source: https://github.com/21y4d/nmapAutomator
+- Original license: MIT License
+
+Modifications in this repository include HTML reporting enhancements and report-only mode.
+
+As required by the MIT License, the original copyright and license notice
+are included in LICENSE.
